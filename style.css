@@ -1,0 +1,43 @@
+
+:root {
+    --ciano-austin: #00E5FF; 
+    --preto-fundo: #000000;
+}
+
+body {
+    background-color: var(--preto-fundo);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+.text-cyan {
+    color: var(--ciano-austin);
+}
+
+.bg-dark-cyan {
+    background-color: rgba(0, 229, 255, 0.1);
+    color: var(--ciano-austin);
+    border: 1px solid var(--ciano-austin);
+}
+
+/* Configuração do Banner */
+.hero-banner {
+    height: 85vh; 
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('img/banner-bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.btn-cyan {
+    background-color: var(--ciano-austin);
+    color: black;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-cyan:hover {
+    background-color: #00b8cc;
+    color: white;
+}
